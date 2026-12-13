@@ -7,7 +7,7 @@ I build practical software — desktop, mobile and automation — with a focus o
 
 | Project | What it is |
 |---|---|
-| **[Clinic Manager](https://github.com/NaderElsamahy/clinic-core-showcase)** | Offline-first, bilingual dental clinic system for Windows (Electron · React · TypeScript). |
+| **[Dentical](https://github.com/NaderElsamahy/clinic-core-showcase)** | Offline-first, bilingual dental clinic system for Windows (Electron · React · TypeScript). |
 | **[Wayyak](https://github.com/NaderElsamahy/wayyak-showcase)** | Intercity carpooling app for the UAE (React Native · Expo). |
 | **Lead-qualification workflow** | n8n + Gemini automation that scores leads and drafts personalised outreach — _TODO: add link_ |
 
